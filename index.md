@@ -3,7 +3,7 @@ layout: homepage
 ---
 
 ## About Me
-I am currently a third-year undergraduate student in [Institute for Interdisciplinary Information Sciences (IIIS, Yao Class)](https://iiis.tsinghua.edu.cn/en/) at [Tsinghua University](https://www.tsinghua.edu.cn/en/), majoring in Artificial Intelligence.
+I am in my senior year at [Tsinghua University](https://www.tsinghua.edu.cn/en/), studying Artificial Intelligence in the [Yao Class at the Institute for Interdisciplinary Information Sciences (IIIS)](https://iiis.tsinghua.edu.cn/en/).
 
 
 <!-- In terms of academic performance, my average GPA is 3.9/4.0.  -->
